@@ -1,12 +1,3 @@
-
-# Jarosław Wierzbowski
-
-### Test Engineer | Industrial Software Development | ABB Traction
-
-Test Engineer working in **ABB's Traction Division**, focused on testing, engineering tools, and software solutions for industrial applications.
-
-My work combines electrical engineering, industrial automation, and software development. I'm particularly interested in improving testing workflows, developing custom engineering applications, and exploring communication between industrial systems.
-
 ## ⚙️ Technical Stack
 
 **Programming & Web Development**
@@ -70,10 +61,10 @@ An engineering project involving a robotic system capable of playing chess again
 - Stockfish chess engine integration.
 - ArUco-based chessboard and piece recognition using OpenCV.
 - Python-based application with a Flet interface.
-- Custom-designed and 3D-printed chessboard and pieces.
 
 ## 🔍 Areas of Expertise & Interest
 
+- Reverse Engineering
 - Railway traction systems and power electronics
 - Industrial testing and diagnostics
 - Test automation and engineering software
